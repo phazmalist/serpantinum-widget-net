@@ -1,0 +1,14 @@
+{
+  "name": "Монитор сети",
+  "description": "Виджеты скорости приёма и передачи сети в стиле встроенного виджета ЦП.",
+  "widget_name": "Сеть",
+  "variant_default": "Обычный",
+  "variant_circle": "Круг",
+  "variant_graph": "График",
+  "set_sine_wave": "Волновая шкала",
+  "set_line_thickness": "Толщина шкалы",
+  "set_updates_per_minute": "Обновлений графика в минуту",
+  "network": "Сеть",
+  "avg": "Сред.",
+  "peak": "Пик"
+}

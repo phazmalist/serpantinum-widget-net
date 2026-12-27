@@ -1,0 +1,14 @@
+{
+  "name": "NET monitor",
+  "description": "Network receive and transmit widgets in the built-in CPU widget styles.",
+  "widget_name": "NET",
+  "variant_default": "Default",
+  "variant_circle": "Circle",
+  "variant_graph": "Graph",
+  "set_sine_wave": "Wave gauge",
+  "set_line_thickness": "Gauge thickness",
+  "set_updates_per_minute": "Graph samples per minute",
+  "network": "Network",
+  "avg": "Avg",
+  "peak": "Peak"
+}
