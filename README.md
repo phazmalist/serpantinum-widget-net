@@ -14,19 +14,7 @@ the recent peak because network links have no universal capacity scale.
 
 ## Install
 
-Link this folder while developing:
+Link this repository folder while developing:
 
 ```sh
-serpantinum plugin link ./plugins/network
-```
-
-Once this plugin has been submitted to and accepted by the marketplace, install
-it there with `serpantinum plugin search net` and
-`serpantinum plugin install phazmalist.network`.
-
-To install directly from GitHub before marketplace approval, use
-`serpantinum plugin install phazmalist/scripts` in a terminal. An unchecked
-repository install requires typing `yes` twice; inspect the repository and the
-commit shown by Serpantinum before confirming.
-
-Validate the folder with `serpantinum plugin validate ./plugins/network`.
+serpantinum plugin link .
